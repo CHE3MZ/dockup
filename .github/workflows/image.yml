@@ -15,8 +15,6 @@ on:
         description: Existing release tag to attach images to (empty = rolling image-latest)
         required: false
         type: string
-  schedule:
-    - cron: "0 4 * * 1"
 
 permissions:
   contents: write
